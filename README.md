@@ -2,7 +2,6 @@
 
 > Easy to use, mistakes protected lib to make indents in strings easily
 
-
 ## Examples
 ``` python
 from autoindent import Indent
@@ -22,4 +21,4 @@ pip install -U autoindent
 ```
 
 
-**AutoIndent** is a easy to use, mistakes protected lib that makes your routine less complicated
+**AutoIndent** is an easy to use, mistake-protected library that makes your routine less complicated
